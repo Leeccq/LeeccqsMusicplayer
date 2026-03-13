@@ -1,0 +1,70 @@
+MusicPlayerApp {
+	background: blue;
+	padding: 0 0 0 0;
+	content-align: center middle;
+}
+
+#showfilebrowsermusicplayerbutton {
+	height: 3;
+	width: 100%;
+	margin: 2;
+}
+
+Image {
+	align: center middle;
+	content-align: center middle;
+	width: 42;
+	height: auto;
+}
+
+#containerimage {
+	align: center middle;
+	content-align: center middle;
+	height: auto;
+	margin: 2;
+}
+
+#horizonmusicplaybuttons {
+	align: center middle;
+}
+
+#horizonmusicplaybuttons > Button {
+	height: 3;
+	min-width: 10%;
+	margin: 1;
+}
+
+#vertimusic {
+	align: center middle;
+	content-align: center middle;
+	text-align: center;
+}
+
+#progressbarsongmusic {
+	width: auto;
+	align: center middle;
+	content-align: center middle;
+}
+
+#horizonprogressbarmusic {
+	content-align: center middle;
+	align: center middle;
+}
+
+#currentimemusicplayer {
+	width: auto;
+}
+
+#totaltimemusicplayer {
+	width: auto;
+}
+
+.infomusictag {
+	text-align: center;
+}
+
+#infomusictagverti {
+	text-align: center;
+	align: center middle;
+	content-align: center middle;
+}

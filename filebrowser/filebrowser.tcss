@@ -1,0 +1,77 @@
+FileBrowser {
+	align: center middle;
+	background: white 0%;
+	padding: 0 0 0 0;
+}
+
+#filebrowsermainwindow {
+	height: 85%;
+	width: 85%;
+	align: left top;
+	background: gray;
+}
+
+#filepathgroup {
+	height: 3;
+	align: center middle;
+	padding: 0 0 0 2;
+	background: black;
+}
+
+#confirmcancelfilebrowser {
+	dock: bottom;
+	height: 5;
+	background: black;
+	align: center middle;
+}
+
+#confirmfilebrowser {
+	background: green;
+	height: 3;
+	margin: 1;
+	width: 48%;
+}
+
+#cancelfilebrowser {
+	background: red;
+	height: 3;
+	width: 48%;
+	margin: 1;
+}
+
+.filesfilebrowser {
+	min-width: 100%;
+	height: 3;
+	margin: 1;
+	content-align: left middle;
+	text-align: left;
+}
+
+.foldersfilebrowser {
+	min-width: 100%;
+	height: 3;
+	margin: 1;
+	content-align: left middle;
+	text-align: left;
+}
+
+.file_selected {
+	background: blue;
+}
+
+.folder_selected {
+	background: blue;
+}
+
+#allfoldersfiles {
+	margin: 2 0 0 2;
+}
+
+#filepathinput {
+	min-width: 80%;
+	border: heavy black;
+}
+
+#filepathinput:focus {
+	border: solid white;
+}
